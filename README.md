@@ -14,8 +14,7 @@ This project is a virtual IoT simulation of a Temperature Monitoring System buil
 - Breadboard & Connecting Wires
 
 ## Circuit Simulation
-Yahan aap apni uploaded photo ka link lagayein:
-![Simulation Screenshot](PASTE_YOUR_IMAGE_URL_HERE)
+<img width="1600" height="720" alt="Image" src="https://github.com/user-attachments/assets/3f42d0aa-1f61-4091-a2b6-130625e135ec" />
 
 ## Video Demonstration
 
